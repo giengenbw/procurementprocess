@@ -1,6 +1,24 @@
-# SAP Procurement Process Knowledge Base
+<p align="center">
+  <img src="assets/logo.png" alt="SAP Procurement Process Knowledge Base" width="128" />
+</p>
 
-Internal Markdown reference for SAP purchasing and related enterprise processes. Confirm every step in the current system before use.
+<h1 align="center">SAP Procurement Process Knowledge Base</h1>
+
+<p align="center">Internal Markdown reference for SAP purchasing and related enterprise processes. Confirm every step in the current system before use.</p>
+
+<p align="center">
+  <a href="#readme-en"><img alt="English" src="https://img.shields.io/badge/English-EN-0F766E?style=for-the-badge" /></a>
+  <a href="#readme-de"><img alt="Deutsch" src="https://img.shields.io/badge/Deutsch-DE-0F766E?style=for-the-badge" /></a>
+  <a href="#readme-zh"><img alt="中文" src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-ZH-0F766E?style=for-the-badge" /></a>
+</p>
+
+<p align="center">
+  <img alt="Docs" src="https://img.shields.io/badge/Docs-SAP-083FA1?style=flat-square" />
+  <img alt="version" src="https://img.shields.io/badge/version-n%2Fa-0F172A?style=flat-square" />
+  <img alt="status" src="https://img.shields.io/badge/status-reference-334155?style=flat-square" />
+</p>
+
+<a id="readme-en"></a>
 
 ## English
 
@@ -63,6 +81,8 @@ Root files besides this README: `CHANGELOG.md`, `UPDATE_PROMPT.md`, `VALIDATION.
 - Steps that delete data, overwrite prices, release documents, post stock, create invoices, or change authorizations need the approval control required by internal policy. The notes are not that policy.
 - This repository has no `LICENSE` file. Do not assume the text may be redistributed.
 
+<a id="readme-de"></a>
+
 ## Deutsch
 
 ### Überblick
@@ -123,6 +143,8 @@ Neben dieser README liegen im Stammverzeichnis `CHANGELOG.md`, `UPDATE_PROMPT.md
 - `VALIDATION.md` dokumentiert eine frühere Prüfung von 35 Prozessdateien und 35 Mermaid-Diagrammen. Unter `docs/` liegen inzwischen mehr Ablaufdateien. `VALIDATION.md` ist eine Momentaufnahme, keine aktuelle Bestandszählung.
 - Schritte, die Daten löschen, Preise überschreiben, Belege freigeben, Bestand buchen, Rechnungen erzeugen oder Berechtigungen ändern, unterliegen der intern vorgeschriebenen Freigabekontrolle. Die Notizen sind nicht diese Richtlinie.
 - Dieses Repository enthält keine `LICENSE`-Datei. Eine Weitergabe des Textes ist nicht vorauszusetzen.
+
+<a id="readme-zh"></a>
 
 ## 中文
 
